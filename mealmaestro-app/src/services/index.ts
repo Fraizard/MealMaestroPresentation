@@ -1,0 +1,15 @@
+export { default as api } from './api';
+export { ingredientService } from './ingredients.service';
+export { recipeService } from './recipes.service';
+export { planningService } from './planning.service';
+export { householdService } from './household.service';
+export { shoppingService } from './shopping.service';
+export { stockService } from './stock.service';
+export { dashboardService } from './dashboard.service';
+export { openFoodFactsService } from './openfoodfacts.service';
+export type { TodayMeal, StockAlert, DashboardStats, DashboardData, NutritionData } from './dashboard.service';
+export type { ProductInfo } from './openfoodfacts.service';
+export { supportService } from './support.service';
+export type { FaqCategory, FaqItem, ContactPayload } from './support.service';
+export { friendsService } from './friends.service';
+export type { Friend, FriendRequest, RecipeInvitation, UserSearchResult, BadgeCount } from './friends.service';

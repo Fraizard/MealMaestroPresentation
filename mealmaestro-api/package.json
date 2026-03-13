@@ -1,0 +1,53 @@
+{
+  "name": "mealmaestro-api",
+  "version": "1.0.0",
+  "description": "Backend API for MealMaestro - Intelligent meal planning assistant",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "ingredients:off:dry-run": "node scripts/reset_and_seed_openfoodfacts.js --dry-run",
+    "ingredients:off:apply": "node scripts/reset_and_seed_openfoodfacts.js --apply",
+    "clean": "npm run clean:logs && npm run clean:uploads",
+    "clean:logs": "rm -rf logs/*.log",
+    "clean:uploads": "find uploads -type f -not -name '.gitkeep' -delete"
+  },
+  "keywords": [
+    "mealmaestro",
+    "meal-planning",
+    "recipes",
+    "food"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "google-auth-library": "^10.5.0",
+    "helmet": "^8.1.0",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "mysql2": "^3.16.0",
+    "openai": "^6.17.0",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "sequelize": "^6.37.7",
+    "uuid": "^13.0.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "nodemon": "^3.1.11",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

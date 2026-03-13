@@ -1,0 +1,36 @@
+# Monorepo
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Build artifacts
+dist/
+build/
+coverage/
+
+# Expo / RN
+.expo/
+web-build/
+*.tsbuildinfo
+
+# Android / iOS generated outputs
+**/android/.gradle/
+**/android/build/
+**/ios/build/
+
+# Uploads and runtime data
+uploads/
+**/uploads/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
